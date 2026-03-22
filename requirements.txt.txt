@@ -1,0 +1,6 @@
+3. Copia **todo** ese código (desde la primera línea hasta el final).
+4. Pégalo en el Bloc de Notas.
+5. Haz clic en **Archivo > Guardar como...**
+6. **Importante:** En nombre pon `app.py` (asegúrate de que no termine en `.txt`). En "Tipo", selecciona "Todos los archivos". Guardalo en tu Escritorio.
+
+#### Crear el archivo `requirements.txt`
