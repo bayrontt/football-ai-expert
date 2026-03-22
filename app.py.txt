@@ -1,0 +1,47 @@
+3. Copia **todo** ese código (desde la primera línea hasta el final).
+4. Pégalo en el Bloc de Notas.
+5. Haz clic en **Archivo > Guardar como...**
+6. **Importante:** En nombre pon `app.py` (asegúrate de que no termine en `.txt`). En "Tipo", selecciona "Todos los archivos". Guardalo en tu Escritorio.
+
+#### Crear el archivo `requirements.txt`
+1. Abre un nuevo **Bloc de Notas**.
+2. Copia este texto:
+   ```text
+   streamlit
+   pandas
+   numpy
+   scipy
+   plotly
+   google-generativeai
+   ```
+3. Haz clic en **Archivo > Guardar como...**
+4. En nombre pon `requirements.txt`. Guárdalo también en tu Escritorio.
+
+---
+
+### 2. Cómo subirlos a GitHub (Sin instalar nada)
+
+No necesitas saber comandos complicados. Usaremos la página web:
+
+1. **Entra a GitHub:** Ve a [github.com](https://github.com/) e inicia sesión.
+2. **Crea el Repositorio:** - Busca el botón verde que dice **"New"** (o el símbolo `+` arriba a la derecha y luego "New repository").
+   - En **Repository name**, escribe: `mi-experto-futbol`.
+   - Baja hasta el final y dale al botón verde **"Create repository"**.
+3. **Sube los archivos:**
+   - Verás una pantalla con mucho texto. Busca un enlace azul que dice **"uploading an existing file"** (está en la parte de arriba).
+   - Ahora, simplemente **arrastra los dos archivos** (`app.py` y `requirements.txt`) desde tu Escritorio hacia el cuadro gris de la página de GitHub.
+4. **Confirma la subida:**
+   - Espera a que carguen.
+   - Abajo verás un botón verde que dice **"Commit changes"**. Haz clic ahí.
+
+---
+
+### 3. ¿Qué sigue?
+¡Felicidades! Tus archivos ya viven en internet. Ahora solo falta conectarlos a **Streamlit** para que veas la aplicación funcionando:
+
+1. Ve a [share.streamlit.io](https://share.streamlit.io/).
+2. Conéctate con tu cuenta de GitHub.
+3. Elige tu repositorio `mi-experto-futbol`.
+4. ¡Dale a **Deploy**!
+
+**Nota sobre la IA:** Recuerda que para que la parte de la IA funcione, debes poner tu "API Key" en los **Secrets** de Streamlit, como dice la guía anterior.
